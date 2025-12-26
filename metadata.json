@@ -1,0 +1,7 @@
+{
+  "name": "TN Anh 8 CK1 - APP",
+  "description": "An interactive and engaging quiz app designed for Grade 8 students to practice for their Semester 1 English exam based on the Global Success curriculum.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
